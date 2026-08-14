@@ -1,0 +1,19 @@
+<p>Switches need to be flipped to match the lit indicators either above or below them.</p>
+<p>Avoid the following switch states:</p>
+<table style="margin: 1em auto;">
+  <tbody>
+    {% for state in invalid_states %}
+    <tr>
+      {% for on in state %}
+      <td style="border: 1px solid #222; padding: 0em;">
+        {% if on %}
+          <svg width="12mm" viewBox="0 0 100 134"><circle cx="50" cy="67" r="17" stroke="#000" fill="none"></circle><path fill="#DDD" d="M44 67h12l6-57H38z" stroke="#000"></path></svg>
+        {% else %}
+          <svg width="12mm" viewBox="0 0 100 134"><circle cx="50" cy="67" r="17" stroke="#000" fill="none"></circle><path fill="#DDD" d="M44 67h12l6 57H38z" stroke="#000"></path></svg>
+        {% endif %}
+      </td>
+      {% endfor %}
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>

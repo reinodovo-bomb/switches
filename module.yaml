@@ -1,0 +1,10 @@
+name: Switches
+repo: reinodovo-bomb/switches
+durations:
+  easy: 30
+  hard: 12
+versions:
+  firmware: 0.0.0
+  manual: 0.0.0
+  hardware: 0.0.0
+  models: 0.0.0
