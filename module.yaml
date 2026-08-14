@@ -4,7 +4,7 @@ versions:
   firmware: 0.1.0
   manual: 0.1.0
   hardware: 0.0.0
-  models: 0.0.0
+  models: 0.1.0
 durations:
   easy: 30
   hard: 12
