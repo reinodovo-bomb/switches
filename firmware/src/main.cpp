@@ -1,14 +1,16 @@
 #include <Arduino.h>
-#include <debouncer.h>
 #include <modules/puzzle_module.h>
 #include <rules.h>
+#include <utils/debouncer.h>
 
 const int RED_PIN = 21, GREEN_PIN = 19;
 PuzzleModule module(StatusLight(RED_PIN, GREEN_PIN));
 
 int LED_PINS[SWITCHES] = {15, 2, 4, 5, 18};
 int SWITCH_PINS[SWITCHES] = {13, 12, 14, 27, 26};
-Debouncer switches[SWITCHES] = {Debouncer(26), Debouncer(27), Debouncer(14), Debouncer(25), Debouncer(13)};
+Debouncer switches[SWITCHES] = {Debouncer(26, INPUT_PULLDOWN), Debouncer(27, INPUT_PULLDOWN),
+                                Debouncer(14, INPUT_PULLDOWN), Debouncer(25, INPUT_PULLDOWN),
+                                Debouncer(13, INPUT_PULLDOWN)};
 
 Rules rules;
 SwitchState target_state;
