@@ -1,7 +1,9 @@
 #include <rules.h>
 
+#include <numeric>
 #include <random>
 #include <set>
+#include <vector>
 
 std::vector<SwitchState> adjancency(SwitchState state) {
   std::vector<SwitchState> adj;

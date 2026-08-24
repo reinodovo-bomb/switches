@@ -1,3 +1,5 @@
+#pragma once
+#include <cstdint>
 #include <set>
 
 #define SWITCHES 5
